@@ -1,17 +1,6 @@
 {
   "runs": [
     {
-      "at": "2026-08-02T13:43:29.502Z",
-      "results": {
-        "teclado-mecanico": [],
-        "monitor-wide": [],
-        "tripe": [],
-        "mic-camera-celular": [],
-        "iluminacao": [],
-        "lente-sony": []
-      }
-    },
-    {
       "at": "2026-08-03T14:56:16.256Z",
       "results": {
         "teclado-mecanico": [],
@@ -1311,6 +1300,17 @@
     },
     {
       "at": "2026-11-29T20:18:22.005Z",
+      "results": {
+        "teclado-mecanico": [],
+        "monitor-wide": [],
+        "tripe": [],
+        "mic-camera-celular": [],
+        "iluminacao": [],
+        "lente-sony": []
+      }
+    },
+    {
+      "at": "2026-12-01T01:40:28.316Z",
       "results": {
         "teclado-mecanico": [],
         "monitor-wide": [],
